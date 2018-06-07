@@ -106,7 +106,7 @@ Write your paper in the [[appropriate page|DSLs-motivation]] on the wiki.
 
 ## Project description and plan 
 This document is for you to collect and clearly convey the goals of your project
-and to convey how you plan to design, implement, and evaluate your DSL.
+and to describe your plan for designing, implementing, and evaluating your DSL.
 
 Place your **project description** in the [[appropriate page|Project-Description]]
 on the wiki. It should address the following issues.
@@ -146,15 +146,15 @@ wiki. It should answer the following questions.
     overcome them, or work around them?
 
 Your writing should be well-structured, with complete sentences (rather than
-bullet points). You don't need to answer all the questions in the order they're
+bullet points). You don't need to answer the questions in the order they're
 presented; but your writing should be clear to someone who is not familiar with
 the project or the domain.
     
 ## Prototype
 Your initial prototype of the language should convey the "user experience": How
 does the user describe a program, and what happens when a program runs? The
-prototype does _not_ need to be fully implemented in a computer: It might exist
-only on paper, as an example program and a picture / sketch of what happens when
+prototype does _not_ need to be fully implemented in a computer. It might exist
+only on paper, as a sample program and a picture / sketch of what happens when
 a program runs. Your prototype should be clear to someone who is familiar with
 DSLs but not familiar with your language or its domain. 
 
