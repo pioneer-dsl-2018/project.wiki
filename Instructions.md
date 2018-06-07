@@ -34,7 +34,7 @@ link._
 
   - [Project repository](#user-content-project-repository) (5%) Fork this
     repository before our next individual meeting.
-  - [Motivation for DSLs (draft)](#user-content-motivation) (5%) Due 24
+  - [Motivation for DSLs (draft)](#user-content-motivation-for-dsls) (5%) Due 24
     hours before our 3rd individual meeting.
   - [Project description and plan](#user-content-project-description-and-plan)
     (5%) Due 24 hours before our 4th individual meeting.
@@ -65,8 +65,8 @@ link._
      (10%) Due Sunday, July 22 @ 11:59pm Pacific.
    - [Preliminary evaluation](#user-content-preliminary-evaluation) (10%) Due
      Sunday, August 5 @ 11:59pm Pacific.
-   - [Motivation for DSLs (final version)](#user-content-motivation) (5%) Due
-     Sunday, August 12 @ 11:59pm Pacific.
+   - [Motivation for DSLs (final version)](#user-content-motivation-for-dsls) 
+     (5%) Due Sunday, August 12 @ 11:59pm Pacific.
    - [Final product](#user-content-final-product) (15%) Due Friday, August 31 @
      11:59pm Pacific.
 
