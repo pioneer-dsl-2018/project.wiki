@@ -270,9 +270,8 @@ well-architected (i.e., modular), well-tested, and well-documented.
 Create a demo video (maximum two minutes) for your language. A screen-recording
 of a program and its execution is sufficient; but you can feel free to add a
 voice-over or any other features that you think would help the viewer understand
-your language.
-
-In your `README.md` file, provide a link to (or embed) your video.
+your language. In your `README.md` file, provide a link to (or embed) your
+video.
 
 ## Final write-up 
 Write a document that describes and reflects on your project. It will
@@ -342,13 +341,13 @@ particular, answer the following questions:
     language differ from the semantics of your DSL?
 
 _Note: Your language implementation overview can serve as a good first draft of
-language implementation section._
+the language implementation section._
 
 **Evaluation:** Provide some analysis of the work you did. In
 particular:
 
--   How "DSL-y" is your language? How close or far away is it from a general-
-    purpose language?
+-   How "DSL-y" is your language? How close or far away is it from a 
+    general-purpose language?
 -   What works well in your language? What are you particularly pleased with?
 -   What could be improved? For example, how could the user's experience
     be better? How might your implementation be simpler or more
