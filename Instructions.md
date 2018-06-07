@@ -11,13 +11,13 @@ Other than the deadlines and requirements described below, you have
 complete freedom. In particular, you're free to choose the domain and
 host language in which you will implement your DSL. You should choose a
 domain that really interests you and for which having a DSL would
-improve yours or others' programming productivity. I and other people in the
-class can also provide guidance for designing / choosing a good project.
+improve yours or others' programming productivity. I will also provide guidance
+for designing / choosing a good project.
 
 ## Phases of the project
 There are two phases to the work for the project. The first phase occurs while
 we're having our individual meetings. The second phase occurs after our last 
-individual meeting, until the end of the course
+individual meeting, and lasts until the end of the course.
 
 ### Phase 1: Individual meetings
 The goals of this phase are to:
@@ -28,6 +28,7 @@ set up for successful.
 
 Here are the milestones, deliverables, and deadlines during this phase (with
 percentage of your project grade in parentheses):
+
 _For a description of what to turn in for each milestone, click the milestone's
 link._
 
@@ -41,13 +42,15 @@ link._
     final) individual meeting.
 
 ### Phase 2: Working on the project
-The goals fo this phase are to work on the design and implementation of your
-project, getting as close to the vision for your project as you can. Along the
+The goals for this phase are to work on the design and implementation of your
+project, getting as close as you can to the vision for your project. Along the
 way, you should also be learning more about specific language design and
 implementation strategies.
 
 Here are the milestones, deliverables, and deadlines during this phase (with
 percentage of your project grade in parentheses):
+
+
 _For a description of what to turn in for each milestone, click the milestone's
 link._
 
@@ -94,7 +97,7 @@ what differentiates a DSL from a general-purpose programming language? What are
 some properties of a well-designed DSL? What are some techniques that language
 implementors use to build DSLs?
 
-The paper should be original (i.e., do more than paraphrase Fowler), it will
+The paper should be original (i.e., do more than paraphrase Fowler), it should
 cite existing sources, and be based on the material we learn during the first
 part of the course. The paper should also use examples of DSLs that we have
 _not_ previously discussed in class.
