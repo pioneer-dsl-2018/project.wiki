@@ -32,13 +32,13 @@ percentage of your project grade in parentheses):
 _For a description of what to turn in for each milestone, click the milestone's
 link._
 
-  - [Project repository](#user-content-project-repository) (5%) Fork this
+  - [Project repository](#project-repository) (5%) Fork this
     repository before our next individual meeting.
-  - [Motivation for DSLs (draft)](#user-content-motivation-for-dsls) (5%) Due 24
+  - [Motivation for DSLs (draft)](#motivation-for-dsls) (5%) Due 24
     hours before our 3rd individual meeting.
-  - [Project description and plan](#user-content-project-description-and-plan)
+  - [Project description and plan](#project-description-and-plan)
     (5%) Due 24 hours before our 4th individual meeting.
-  - [Prototype](#user-content-prototype) (10%) Due 24 hours before our 5th (and
+  - [Prototype](#prototype) (10%) Due 24 hours before our 5th (and
     final) individual meeting.
 
 ### Phase 2: Working on the project
@@ -54,20 +54,20 @@ percentage of your project grade in parentheses):
 _For a description of what to turn in for each milestone, click the milestone's
 link._
 
-   - [Design notebook entries](#user-content-design-notebook) (10%) You'll write
+   - [Design notebook entries](#design-notebook) (10%) You'll write
      six entries in your design notebook. An entry is due every Sunday @ 11:59pm
      Pacific, starting on Sunday, July 22. 
-   - [Critiques](#user-content-critiques) (10%) You'll critique another person's
+   - [Critiques](#critiques) (10%) You'll critique another person's
      project each week, by commenting on their design notebook. You'll submit
      six critiques, each due every Tuesday @ 11:59pm Pacific, starting on
      Tuesday, July 24.
-   - [Language design and implementation overview](#user-content-language-design-and-implementation-overview) 
+   - [Language design and implementation overview](#language-design-and-implementation-overview) 
      (10%) Due Sunday, July 22 @ 11:59pm Pacific.
-   - [Preliminary evaluation](#user-content-preliminary-evaluation) (10%) Due
+   - [Preliminary evaluation](#preliminary-evaluation) (10%) Due
      Sunday, August 5 @ 11:59pm Pacific.
-   - [Motivation for DSLs (final version)](#user-content-motivation-for-dsls) 
+   - [Motivation for DSLs (final version)](#motivation-for-dsls) 
      (5%) Due Sunday, August 12 @ 11:59pm Pacific.
-   - [Final product](#user-content-final-product) (15%) Due Friday, August 31 @
+   - [Final product](#final-product) (15%) Due Friday, August 31 @
      11:59pm Pacific.
 
 ## Project repository
