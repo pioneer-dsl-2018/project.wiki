@@ -34,8 +34,8 @@ link._
 
   - [Project repository](#user-content-project-repository) (5%) Fork this
     repository before our next individual meeting.
-  - [Motivation for DSLs (draft)](#user-content-motivation) (5%) Due 24 hours
-    before our 3rd individual meeting.
+  - [Motivation for DSLs (draft)](#user-content-motivation-for-DSLs) (5%) Due 24
+    hours before our 3rd individual meeting.
   - [Project description and plan](#user-content-project-description-and-plan)
     (5%) Due 24 hours before our 4th individual meeting.
   - [Prototype](#user-content-prototype) (10%) Due 24 hours before our 5th (and
