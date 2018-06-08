@@ -26,6 +26,11 @@ The goals of this phase are to:
 You and I will work closely during this phase to make sure that your project is
 set up for successful. 
 
+During the meetings, please take notes. It's likely that—in each meeting—I'll
+give you a few extra things to do, to keep your project on track. Please be sure
+you understand what I'm asking you to do and have those things ready for the
+next time we meet.
+
 Here are the milestones, deliverables, and deadlines during this phase (with
 percentage of your project grade in parentheses):
 
