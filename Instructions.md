@@ -73,12 +73,58 @@ link._
 ## Project repository
 Your project will live in a single repository. The code will, of course,
 be in this repository. The project documents (for the critiques, notebooks,
-and milestones) will be in the repository's wiki. To set up your repository
-for the project, fork this repository.
+and milestones) will be in the repository's wiki. **To set up your repository
+for the project, fork this repository.**
 
 **As soon as you create the repository, submit a pull request.** The pull
 request will make it possible for your critique partner to review your work, in
 Phase 2.
+
+### Adding the project wiki to your repository  
+Whereas the project repository contains all the code for your project, the wiki
+contains all the instructions and documents / assignments for the project.
+You'll need to follow these extra steps to add the wiki files to your
+repository. It's a bit complicated, so be sure to read the directions carefully.
+
+#### Step 1: Create a page on _your_ wiki
+   1. Visit the GitHub page for your project.
+   1. Click on the `Wiki` tab at the top of the page.
+   1. Click the `Create the first page` button.
+   1. Click the `Save Page` button.
+
+#### Step 2: Clone your wiki to your computer
+On your wiki's home page, click the `Clone in Desktop` button to clone the wiki
+to your computer. This step is just like cloning any other repository to your
+computer. **This is now your local clone for the project deliverables.** You'll
+edit these files, and commit + push them back to GitHub to turn things in.
+
+#### Step 3: Copy all the wiki files to your clone
+Now, we need to take all the files I've provided and copy them to your wiki.
+Here's how:
+   1. Visit the [homepage](https://github.com/pioneer-dsl-2018/project/wiki) for
+      the project wiki, 
+   1. Click the `Clone in Desktop` button. **I recommend cloning to a temporary
+      location.** You're eventually going to delete this directory.
+   1. On your computer, open the folder you just created by cloning the project
+      wiki. You should see a bunch of markdown (`.md`) files in this folder.
+   1. Copy these files and paste them into _your_ wiki clone (i.e., the
+      directory you created in Step 2). Your computer will probably warn you
+      that you're overwriting or replacing the file `Home.md`. That's good, you
+      want to overwrite it.
+   1. Once you've copied the files to _your_ wiki clone, delete this clone. You
+      don't want to get confused and edit these files, which we cloned just so
+      that you could copy the files.
+
+#### Step 4: Add, commit, and push all the new wiki files
+Back in your clone, you should see a bunch of new files—all the ones you copied
+over. You should add, commit, and push these files to GitHub.
+
+#### Step 5: Confirm that everything worked
+   1. Visit the GitHub page for your project.
+   1. Click on the `Wiki` tab at the top of the page.
+   1. You should see an updated message on the `Home` page, and a sidebar on the
+      right-hand side with links to more pages.
+   1. If you had any issues or problems, please send me a message on Schoology.
 
 ### Using your repository
 This repository contains the implementation for your language, including 
