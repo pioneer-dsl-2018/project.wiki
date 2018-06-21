@@ -149,7 +149,7 @@ some properties of a well-designed DSL? What are some techniques that language
 implementors use to build DSLs?
 
 The paper should be original (i.e., do more than paraphrase Fowler), it should
-cite existing sources, and be based on the material we learn during the first
+cite existing sources, and be based on the material we learned during the first
 part of the course. The paper should also use examples of DSLs that we have
 _not_ previously discussed in class.
 
